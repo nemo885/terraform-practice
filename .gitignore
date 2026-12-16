@@ -9,3 +9,6 @@ secrets-test/
 *.tfstate*
 .terraform/
 *.tfvars
+
+Network-project/
+VPC/
