@@ -5,7 +5,7 @@ variable "env_name" {
 }
 
 variable "host_port" {
-    type = number
-    default = 8080
-  
+  type    = number
+  default = 8080
+
 }

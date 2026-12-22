@@ -7,8 +7,8 @@ resource "terraform_data" "first" {
 }
 
 resource "terraform_data" "second" {
-  input      = "второй"
-  
+  input = "второй"
+
 
   provisioner "local-exec" {
     command = "echo creating second"

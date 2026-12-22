@@ -1,21 +1,21 @@
 variable "db_password" {
-    type = string
-    sensitive = true
+  type      = string
+  sensitive = true
 
-  
+
 }
 
 variable "env_name" {
-    type = string
-  
+  type = string
+
 }
- 
+
 variable "app_port" {
-    type = number
-  
+  type = number
+
 }
 
 variable "postgres_version" {
-    type = string
-  
+  type = string
+
 }
